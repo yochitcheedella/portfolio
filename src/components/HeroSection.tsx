@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { HERO_PLATES } from '../data/portfolio';
+import { TechTextWordmark } from './TechTextWordmark';
 
 interface HeroSectionProps {
   currentIdx: number;
@@ -45,23 +46,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       </div>
 
       <div className="h-left">
-        <svg
-          className="word-svg"
-          viewBox="0 0 150 760"
-          preserveAspectRatio="xMidYMid meet"
-          aria-label="YOCHIT CHEEDELLA"
-        >
-          <text
-            x="-750"
-            y="128"
-            transform="rotate(-90)"
-            textLength="740"
-            lengthAdjust="spacing"
-          >
-            YOCHIT CHEEDELLA
-          </text>
-        </svg>
-        <div className="word-mobile">YOCHIT CHEEDELLA</div>
+        <TechTextWordmark />
       </div>
 
       <div className="h-mid">
