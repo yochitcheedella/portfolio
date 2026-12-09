@@ -1478,6 +1478,67 @@ footer {
   color: #fff;
 }
 
+/* ─── Glow Cursor ─── */
+.glow-cursor-aura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0;
+  background: radial-gradient(
+    circle,
+    rgba(232, 50, 28, 0.22) 0%,
+    rgba(232, 50, 28, 0.08) 42%,
+    transparent 72%
+  );
+  filter: blur(8px);
+  transition: opacity 0.25s ease, width 0.25s ease, height 0.25s ease;
+  will-change: transform;
+}
+
+.glow-cursor-aura.is-hover {
+  width: 310px;
+  height: 310px;
+  background: radial-gradient(
+    circle,
+    rgba(232, 50, 28, 0.3) 0%,
+    rgba(232, 50, 28, 0.11) 45%,
+    transparent 72%
+  );
+}
+
+.glow-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  background: var(--red);
+  box-shadow: 0 0 12px rgba(232, 50, 28, 0.65);
+  transition: opacity 0.2s ease, width 0.18s ease, height 0.18s ease;
+  will-change: transform;
+}
+
+.glow-cursor-dot.is-hover {
+  width: 14px;
+  height: 14px;
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .glow-cursor-aura,
+  .glow-cursor-dot {
+    display: none;
+  }
+}
+
 @media (max-width: 1000px) {
   .mobile-menu-btn {
     display: flex;

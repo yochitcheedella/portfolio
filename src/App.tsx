@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { HeroSection } from './components/HeroSection';
 import { PortfolioSections } from './components/PortfolioSections';
 import { ContactFooter } from './components/ContactFooter';
+import { GlowCursor } from './components/GlowCursor';
 
 function formatIST(date: Date): string {
   try {
@@ -65,6 +66,7 @@ export function App() {
 
   return (
     <>
+      <GlowCursor />
       <div className="guides" aria-hidden="true">
         {Array.from({ length: 12 }).map((_, i) => (
           <i key={i} />
