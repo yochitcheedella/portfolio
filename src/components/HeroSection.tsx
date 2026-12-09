@@ -107,7 +107,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         {/* Enhanced portrait placed in the middle empty whitespace */}
         <figure className="portrait-card">
           <div className="portrait-frame">
-            <img src="/yochit.jpg" alt="Yochit Cheedella portrait" />
+            <img
+              src="/yochit.jpg"
+              alt="Yochit Cheedella — AI and Software Developer portrait"
+              loading="eager"
+              decoding="async"
+            />
           </div>
           <figcaption className="portrait-caption">
             <span>YOCHIT CHEEDELLA</span>
