@@ -1,72 +1,895 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href="https://yochit-cheedella.pages.dev/" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://yochit-cheedella.pages.dev/">
+<title>Yochit Cheedella | AI &amp; Software Developer Portfolio</title>
+<meta name="description" content="Explore the portfolio of Yochit Cheedella, an AI &amp; Data Science student, software developer, and technology enthusiast. Discover projects, Nokia AI internship experience, HyperTest experience, and leadership achievements.">
+<meta name="keywords" content="Yochit Cheedella, Yochit Portfolio, AI Developer, Software Developer, AI and Data Science, Nokia AI Internship, HyperTest, React Developer, Java Developer, Vishnu Institute of Technology">
+<meta name="author" content="Yochit Cheedella">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f2f1ec">
+<meta property="og:title" content="Yochit Cheedella | Developer Portfolio">
+<meta property="og:description" content="Explore my projects, technical experience, internships and achievements.">
+<meta property="og:image" content="https://yochit-cheedella.pages.dev/yochit.jpg">
+<meta property="og:url" content="https://yochit-cheedella.pages.dev/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yochit Cheedella | Developer Portfolio">
+<meta name="twitter:description" content="Explore my projects, technical experience, internships and achievements.">
+<meta name="twitter:image" content="https://yochit-cheedella.pages.dev/yochit.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cheedella Bala Venkata Satya Yochit","alternateName":"Yochit Cheedella","url":"https://yochit-cheedella.pages.dev/","image":"https://yochit-cheedella.pages.dev/yochit.jpg","jobTitle":"AI and Software Developer","alumniOf":{"@type":"CollegeOrUniversity","name":"Vishnu Institute of Technology"},"sameAs":["https://github.com/yochitcheedella","https://www.linkedin.com/in/yochit-cheedella-548530350/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f1ec; --ink:#111; --mute:#6f6d66; --hair:rgba(17,17,17,.12); --red:#e8321c; --dark:#0d0d0d;
+  --sans:"Inter","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --pad:32px;
+  --bar:rgba(242,241,236,.94); --ul:#2c2c29; --btn:rgba(255,255,255,.4); --frame:#cfcdc6; --featbg:#0d0d0d;
+}
+:root[data-theme="dark"]{
+  --paper:#121211; --ink:#f2f1ec; --mute:#9a988f; --hair:rgba(255,255,255,.13);
+  --bar:rgba(18,18,17,.92); --ul:#d6d4cc; --btn:rgba(255,255,255,.05); --frame:#2a2a28; --featbg:#1b1b19;
+}
+body{transition:background .35s,color .35s}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.45}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.red{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
-    <title>Yochit Cheedella | AI &amp; Software Developer Portfolio</title>
-    <meta
-      name="description"
-      content="Explore the portfolio of Yochit Cheedella, an AI & Data Science student, software developer, and technology enthusiast. Discover projects, Nokia AI internship experience, HyperTest experience, and leadership achievements."
-    />
-    <meta
-      name="keywords"
-      content="Yochit Cheedella, Yochit Portfolio, AI Developer, Software Developer, AI and Data Science, Nokia AI Internship, HyperTest, React Developer, Java Developer, Vishnu Institute of Technology"
-    />
-    <meta name="author" content="Yochit Cheedella" />
-    <meta name="robots" content="index, follow" />
+/* reveal on scroll (only when JS is running) */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Yochit Cheedella | Developer Portfolio" />
-    <meta
-      property="og:description"
-      content="Explore my projects, technical experience, internships and achievements."
-    />
-    <meta property="og:image" content="https://yochit-cheedella.pages.dev/yochit.jpg" />
-    <meta property="og:url" content="https://yochit-cheedella.pages.dev/" />
-    <meta property="og:type" content="website" />
+/* column guides */
+.guides{position:fixed;inset:0 var(--pad);display:grid;grid-template-columns:repeat(12,1fr);pointer-events:none;z-index:1;transition:opacity .25s}
+.guides i{border-left:1px solid var(--hair)}
+.guides i:last-child{border-right:1px solid var(--hair)}
+body.noguides .guides{opacity:0}
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Yochit Cheedella | Developer Portfolio" />
-    <meta
-      name="twitter:description"
-      content="Explore my projects, technical experience, internships and achievements."
-    />
-    <meta name="twitter:image" content="https://yochit-cheedella.pages.dev/yochit.jpg" />
+/* top bar */
+.bar{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair);height:64px;padding:0 var(--pad);display:grid;grid-template-columns:repeat(12,1fr);align-items:center}
+.logo{grid-column:1/4;font-weight:800;font-size:15px;letter-spacing:-.01em;text-transform:uppercase;white-space:nowrap}
+.logo sup{font-size:8px;font-weight:600;margin-left:2px}
+.coords{grid-column:4/6}
+.clock{grid-column:6/8}
+.nav{grid-column:8/12;display:flex;gap:22px;justify-content:flex-end}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:hover,.nav a.act{color:var(--red)}
+.nav a:hover::after,.nav a.act::after{transform:scaleX(1)}
+.gridbtn{grid-column:12/13;justify-self:end;cursor:pointer;background:none;border:0;color:inherit;display:flex;align-items:center;gap:8px}
+.gridbtn b{width:9px;height:9px;border:1px solid var(--ink);border-radius:50%;display:inline-block}
+body:not(.noguides) .gridbtn b{background:var(--ink)}
+.menubtn{display:none;background:none;border:1px solid var(--ink);padding:8px 12px;cursor:pointer;color:inherit}
 
-    <!-- Structured Data (Person Schema) -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Cheedella Bala Venkata Satya Yochit",
-        "alternateName": "Yochit Cheedella",
-        "url": "https://yochit-cheedella.pages.dev/",
-        "image": "https://yochit-cheedella.pages.dev/yochit.jpg",
-        "jobTitle": "AI and Software Developer",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Vishnu Institute of Technology"
-        },
-        "sameAs": [
-          "https://github.com/yochitcheedella",
-          "https://www.linkedin.com/in/yochit-cheedella-548530350/"
-        ]
-      }
-    </script>
+/* hero */
+.hero{position:relative;z-index:2;padding:0 var(--pad) 72px}
+.h-top{display:grid;grid-template-columns:repeat(12,1fr);padding-top:30px;color:var(--mute)}
+.h-top span:nth-child(1){grid-column:1/3}
+.h-top span:nth-child(2){grid-column:3/8}
+.h-top span:nth-child(3){grid-column:8/13;text-align:right}
+.h-main{display:grid;grid-template-columns:repeat(12,1fr);column-gap:0;margin-top:34px;align-items:start}
+.h-copy{grid-column:1/8;padding-right:36px}
+.name{font-weight:900;text-transform:uppercase;letter-spacing:-.055em;line-height:.86;font-size:clamp(46px,7.7vw,150px)}
+.name span{display:block}
+.name span:last-child{color:var(--ink)}
+.name .dot{color:var(--red)}
+.intro{margin-top:38px;font-size:clamp(17px,1.5vw,23px);line-height:1.4;max-width:560px;font-weight:500}
+.intro em{font-style:normal;color:var(--red)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--hair);background:var(--btn);padding:11px 16px;transition:.15s;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.facts{display:flex;gap:44px;align-items:flex-end;margin-top:54px;padding-top:22px;border-top:1px solid var(--ink);flex-wrap:wrap}
+.facts .gpa b{display:block;font-weight:800;font-size:clamp(64px,7.4vw,130px);letter-spacing:-.06em;line-height:.85}
+.facts .gpa span,.facts .f span{color:var(--mute);display:block;margin-top:10px}
+.facts .f b{display:block;font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+.portrait{grid-column:8/13;position:relative;margin:0}
+.portrait .frame{position:relative;aspect-ratio:4/5;background:var(--frame);overflow:hidden;border:1px solid var(--ink)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.portrait .fw{position:relative}
+.portrait .fw::before{content:"";position:absolute;right:-14px;bottom:-14px;width:46%;height:34%;background:var(--red);z-index:-1}
+.portrait .ptag{position:absolute;left:14px;top:14px;background:var(--paper);color:var(--ink);padding:6px 9px;z-index:2}
+.portrait figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:26px;color:var(--mute)}
+
+/* featured plate band */
+.band{position:relative;z-index:2;padding:0 var(--pad) 96px;border-bottom:1px solid var(--hair)}
+.band-top{display:grid;grid-template-columns:repeat(12,1fr);color:var(--mute);padding:20px 0;border-top:1px solid var(--ink)}
+.band-top span:first-child{grid-column:1/4}
+.band-top span:nth-child(2){grid-column:4/9}
+.band-top span:last-child{grid-column:9/13;text-align:right}
+.feat{background:var(--featbg);color:#f2f1ec;position:relative;overflow:hidden;min-height:540px;display:flex;flex-direction:column;justify-content:space-between;padding:32px 36px}
+.feat::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 85% 85%,rgba(232,50,28,.14),transparent 60%),radial-gradient(500px 300px at 15% 10%,rgba(255,255,255,.05),transparent 60%)}
+.dots i{position:absolute;width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.35)}
+.feat>*{position:relative}
+.feat-top{display:flex;justify-content:space-between;color:#a8a69e}
+.feat-mid h2{font-size:clamp(38px,4.8vw,80px);font-weight:800;letter-spacing:-.045em;line-height:1}
+.feat-mid p{margin-top:16px;color:#cfcdc5;font-size:clamp(15px,1.15vw,18px);max-width:620px;line-height:1.5}
+.feat-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.fm{display:flex;gap:34px;flex-wrap:wrap}
+.fm div span{display:block;color:#8e8c85;margin-bottom:6px}
+.fm div b{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.big{font-weight:900;font-size:clamp(100px,12vw,220px);letter-spacing:-.07em;line-height:.74;color:var(--red);margin-right:-6px}
+.feat.swap .feat-mid,.feat.swap .big,.feat.swap .fm{animation:sw .45s ease}
+@keyframes sw{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.strip{display:grid;grid-template-columns:repeat(7,1fr);margin-top:0;border-bottom:1px solid var(--hair)}
+.strip button{background:none;border:0;border-top:2px solid transparent;text-align:left;padding:16px 8px 18px 0;cursor:pointer;color:var(--ink);font:inherit}
+.strip button b{display:block;font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.03em;color:#9a988f;transition:.2s}
+.strip button span{color:#8b897f;display:block}
+.strip button small{display:block;color:#b2b0a7;font-size:9px;margin-top:4px}
+.strip button:hover b{color:var(--ink)}
+.strip button.on{border-top-color:var(--red)}
+.strip button.on b{color:var(--ink)}
+.strip button.on small{color:var(--red)}
+
+/* sections */
+section{position:relative;z-index:2;padding:110px var(--pad);border-bottom:1px solid var(--hair)}
+.sec-top{display:grid;grid-template-columns:repeat(12,1fr);margin-bottom:56px;color:var(--mute)}
+.sec-top span:first-child{grid-column:1/3}
+.sec-top span:last-child{grid-column:9/13;text-align:right}
+h3.title{font-size:clamp(38px,6.2vw,104px);font-weight:900;letter-spacing:-.055em;line-height:.9;margin-bottom:56px}
+h3.title em{font-style:normal;color:var(--red)}
+
+.xp{display:grid;grid-template-columns:repeat(12,1fr);padding:28px 0;border-top:1px solid var(--hair)}
+.xp:first-of-type{border-top:1px solid var(--ink)}
+.xp .when{grid-column:1/3;color:var(--mute);padding-top:6px}
+.xp .who{grid-column:3/7;padding-right:20px}
+.xp .who b{display:block;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.03em;line-height:1.1;transition:color .2s}
+.xp .who span{color:var(--mute);font-size:14px}
+.xp ul{grid-column:7/13;margin-left:18px;font-size:16px;color:var(--ul)}
+.xp li{margin-bottom:7px}
+.xp:hover .who b{color:var(--red)}
+.plink{display:inline-block;margin:14px 14px 0 0;border-bottom:1px solid var(--red);color:var(--red);padding-bottom:2px}
+.plink:hover{color:var(--ink);border-color:var(--ink)}
+.subhead{margin:64px 0 8px;color:var(--mute)}
+
+.const{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:start}
+.sky{background:var(--featbg);position:relative;aspect-ratio:4/3.1}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.node{cursor:pointer}
+.node circle.c{fill:#f2f1ec;transition:.2s}
+.node circle.h{fill:none;stroke:#fff;stroke-opacity:0;transition:.2s}
+.node:hover circle.h,.node.on circle.h{stroke-opacity:.7}
+.node.on circle.c{fill:var(--red)}
+.node text{fill:#bdbbb2;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.node.on text{fill:#fff}
+.skills h4{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.skills p{font-size:17px;font-weight:500;margin-bottom:26px;line-height:1.5}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chip{background:none;border:1px solid var(--hair);padding:9px 14px;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--hair)}
+.pc{padding:26px 24px 30px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);cursor:pointer;transition:.2s;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+.pc:hover{background:var(--ink);color:var(--paper)}
+.pc .n{font-size:clamp(46px,4.5vw,72px);font-weight:900;letter-spacing:-.06em;color:var(--red);line-height:1}
+.pc h5{font-size:22px;letter-spacing:-.03em;margin:22px 0 6px}
+.pc p{font-size:14px;color:var(--mute);line-height:1.5}
+.pc:hover p{color:#bdbbb2}
+.pc .tags{margin-top:16px;color:var(--mute)}
+.pc.hide{display:none}
+
+/* contact */
+.contact{background:#0d0d0d;color:#f2f1ec}
+.contact .sec-top{color:#8e8c85}
+.contact h3.title{color:#f2f1ec}
+.c-grid{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.c-info p.lede{color:#bdbbb2;font-size:19px;margin-bottom:34px;max-width:440px}
+.c-list{border-top:1px solid #3a3a37}
+.c-list a,.c-list div{display:block;padding:18px 0;border-bottom:1px solid #3a3a37;transition:.15s}
+.c-list span.k{display:block;color:#8e8c85;margin-bottom:6px}
+.c-list b{font-size:clamp(17px,1.5vw,22px);font-weight:600;letter-spacing:-.02em;word-break:break-word}
+.c-list a:hover{color:var(--red);padding-left:10px}
+.c-form{background:#161615;border:1px solid #2f2f2c;padding:36px}
+.c-form h4{font-size:26px;letter-spacing:-.03em;margin-bottom:6px}
+.c-form .sub{color:#9a988f;font-size:14px;margin-bottom:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fld{display:flex;flex-direction:column;margin-bottom:22px}
+.fld label{color:#9a988f;margin-bottom:6px}
+.fld label i{color:var(--red);font-style:normal}
+.fld input,.fld select,.fld textarea{width:100%;background:transparent;border:0;border-bottom:1px solid #55554f;color:#f2f1ec;font:inherit;font-size:16px;padding:11px 0;outline:none;border-radius:0;transition:border-color .2s}
+.fld select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,#9a988f 50%),linear-gradient(135deg,#9a988f 50%,transparent 50%);background-position:calc(100% - 12px) 50%,calc(100% - 6px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.fld select option{background:#161615;color:#f2f1ec}
+.fld textarea{min-height:130px;resize:vertical;line-height:1.5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--red)}
+.fld.bad input,.fld.bad select,.fld.bad textarea{border-color:#ff6b57}
+.fld .err{color:#ff8a78;font-size:12px;margin-top:6px;min-height:0;display:none}
+.fld.bad .err{display:block}
+.cnt{align-self:flex-end;color:#77756d;margin-top:6px}
+.consent{display:flex;gap:12px;align-items:flex-start;color:#bdbbb2;font-size:14px;margin:4px 0 26px;cursor:pointer}
+.consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--red);flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.submit{background:var(--red);border:0;color:#fff;padding:16px 28px;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;transition:.15s}
+.submit:hover{background:#f2f1ec;color:#111}
+.submit[disabled]{opacity:.55;cursor:wait}
+.status{margin-top:20px;font-size:15px;padding:14px 16px;display:none;border-left:3px solid var(--red);background:#1d1d1b}
+.status.show{display:block}
+.status.ok{border-color:#4ade80}
+.status a{color:var(--red);border-bottom:1px solid var(--red)}
+footer{position:relative;z-index:2;background:#0d0d0d;color:#8e8c85;padding:22px var(--pad);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #2a2a27}
+
+/* ===== v5 enhancements ===== */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;z-index:60}
+.tools{grid-column:12/13;justify-self:end;display:flex;gap:14px;align-items:center}
+.themebtn{background:none;border:1px solid var(--ink);width:28px;height:28px;border-radius:50%;cursor:pointer;color:inherit;display:grid;place-items:center;font-size:13px;line-height:1;transition:.2s}
+.themebtn:hover{background:var(--ink);color:var(--paper)}
+.rot{display:flex;align-items:center;gap:10px;margin-top:30px;color:var(--red);min-height:20px}
+.rot .caret{display:inline-block;width:2px;height:14px;background:var(--red);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.rot + .intro{margin-top:14px}
+@keyframes up{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.js .name>span{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.js .name>span:nth-child(2){animation-delay:.12s}
+.js .rot,.js .intro,.js .btns,.js .facts{animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.js .portrait .fw{animation:up 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.portrait .frame img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.portrait:hover .frame img{transform:scale(1.045)}
+
+.marq{position:relative;z-index:2;overflow:hidden;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair);padding:18px 0;background:var(--paper)}
+.mtrack{display:flex;width:max-content;animation:mq 46s linear infinite}
+.marq:hover .mtrack{animation-play-state:paused}
+.mtrack span{padding-right:44px;font-size:clamp(22px,2.8vw,42px);font-weight:900;letter-spacing:-.045em;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mtrack span:nth-child(even){color:transparent;-webkit-text-stroke:1px var(--ink)}
+.mtrack span::after{content:"✦";color:var(--red);font-size:.5em;-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);padding:0 var(--pad);border-bottom:1px solid var(--hair)}
+.st{padding:38px 20px 38px 0;border-right:1px solid var(--hair)}
+.st+.st{padding-left:26px}
+.st:last-child{border-right:0}
+.st b{display:block;font-size:clamp(46px,6vw,104px);font-weight:900;letter-spacing:-.06em;line-height:.9}
+.st b i{font-style:normal;color:var(--red)}
+.st>span{display:block;margin-top:12px;color:var(--mute)}
+.st b .num{display:inline}
+
+.feat::after{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,72%) var(--my,28%),rgba(232,50,28,.16),transparent 62%);pointer-events:none;transition:opacity .3s}
+.feat-mid{max-width:58%}
+.art{position:absolute;right:38px;top:104px;width:min(27%,310px);color:#f2f1ec;opacity:.95}
+.art svg{width:100%;height:auto;display:block;overflow:visible}
+.art svg text{font-family:var(--mono)}
+.feat.swap .art{animation:sw .5s ease}
+.scan{animation:scan 3.2s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(136px)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.25);opacity:.7}}
+.pc{position:relative}
+.pc .th{position:absolute;right:20px;top:22px;width:92px;opacity:.9}
+.pc .th svg{width:100%;height:auto;display:block}
+.pc .th .scan,.pc .th .pulse{animation:none}
+
+.totop{position:fixed;right:22px;bottom:22px;z-index:45;width:44px;height:44px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;font-size:18px;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop:hover{background:var(--red);border-color:var(--red);color:#fff}
+.xp{transition:background .25s,padding-left .25s}
+.xp:hover{background:linear-gradient(90deg,rgba(232,50,28,.07),transparent 60%);padding-left:12px}
+
+/* responsive */
+@media(max-width:1100px){
+  .coords,.clock,.gridbtn{display:none}
+  .logo{grid-column:1/8}
+  .nav{grid-column:8/12}
+}
+@media(max-width:1000px){
+  :root{--pad:20px}
+  .guides{grid-template-columns:repeat(4,1fr)}
+  .guides i:nth-child(n+5){display:none}
+  .h-top span:nth-child(2){display:none}
+  .h-top span:nth-child(3){grid-column:3/13}
+  .h-main{display:block}
+  .h-copy{padding-right:0}
+  .name{font-size:clamp(44px,13.5vw,130px)}
+  .portrait{margin:44px 14px 0 0;max-width:520px}
+  .intro{margin-top:44px}
+  .band-top span:nth-child(2){display:none}
+  .band-top span:last-child{grid-column:5/13}
+  .feat{padding:24px;min-height:420px}
+  .feat-mid{max-width:100%}
+  .art{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .st:nth-child(3){padding-left:0}
+  .st:nth-child(2){border-right:0}
+  .st{border-bottom:1px solid var(--hair)}
+  .pc .th{width:76px}
+  .strip{grid-template-columns:repeat(4,1fr)}
+  .xp{display:block}
+  .xp .who{margin:6px 0 12px}
+  .xp ul{margin-top:8px}
+  .const{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .c-grid{grid-template-columns:1fr;gap:48px}
+  .sec-top span:last-child{display:none}
+  section{padding:76px var(--pad)}
+}
+@media(max-width:700px){
+  .bar{display:flex;justify-content:space-between}
+  .tools{margin-left:auto;margin-right:12px}
+  .menubtn{display:block}
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;padding:8px var(--pad) 18px;border-bottom:1px solid var(--ink)}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--hair)}
+  .cards{grid-template-columns:1fr}
+  .strip{grid-template-columns:repeat(3,1fr)}
+  .row{grid-template-columns:1fr;gap:0}
+  .c-form{padding:24px 20px}
+  .facts{gap:28px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js");try{var th=localStorage.getItem("theme");if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
+
+<div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="logo" href="#top">Yochit Cheedella<sup>®</sup></a>
+  <span class="mono coords">16°32'N · 81°31'E</span>
+  <span class="mono clock" id="clock">IST --:--:-- · +05:30</span>
+  <nav class="nav mono" id="nav">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="tools"><button class="themebtn" id="themebtn" aria-label="Switch between light and dark theme" title="Switch theme">◐</button><button class="gridbtn mono" id="gridbtn" aria-label="Toggle column guides">Grid <b></b></button></div>
+  <button class="menubtn mono" id="menubtn" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="h-top mono">
+    <span>(01)</span>
+    <span>AI &amp; Software Developer</span>
+    <span>Portfolio · 2026 · Bhimavaram, Andhra Pradesh, India</span>
+  </div>
+
+  <div class="h-main">
+    <div class="h-copy">
+      <h1 class="name"><span>Yochit</span><span>Cheedella<span class="dot" style="display:inline">.</span></span></h1>
+      <div class="rot mono" aria-label="Roles"><span>→</span><span id="rot"></span><i class="caret"></i></div>
+      <p class="intro">AI &amp; software engineer building intelligent systems and full-stack software: <em>computer vision pipelines, scalable APIs</em> and responsive web products engineered for real-world impact.</p>
+      <div class="btns mono">
+        <a class="btn" href="https://github.com/yochitcheedella" target="_blank" rel="noopener">&lt;/&gt; GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/yochit-cheedella-548530350/" target="_blank" rel="noopener">◍ LinkedIn</a>
+        <a class="btn primary" href="#contact">Contact ↗</a>
+      </div>
+      <div class="facts">
+        <div class="gpa"><b>9.23</b><span class="mono">Cumulative GPA / 10</span></div>
+        <div class="f"><b>B.Tech AI &amp; DS</b><span class="mono">Vishnu Institute of Technology</span></div>
+        <div class="f"><b>HyperTest Inc.</b><span class="mono">Junior Software Engineer</span></div>
+      </div>
+    </div>
+
+    <figure class="portrait">
+      <div class="fw"><div class="frame">
+        <img src="/yochit.jpg" width="510" height="622" alt="Portrait of Yochit Cheedella in a black blazer">
+      </div>
+      <span class="ptag mono">Y®</span></div>
+      <figcaption class="mono"><span>Yochit Cheedella</span><span>AI &amp; Software Engineer</span></figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="marq" aria-hidden="true"><div class="mtrack" id="mtrack"></div></div>
+
+<div class="stats">
+  <div class="st rv"><b><span class="num" data-to="9.23" data-dec="2">9.23</span></b><span class="mono">Cumulative GPA / 10</span></div>
+  <div class="st rv"><b><span class="num" data-to="2">2</span><i>+</i></b><span class="mono">Projects built</span></div>
+  <div class="st rv"><b><span class="num" data-to="3">3</span></b><span class="mono">Industry roles</span></div>
+  <div class="st rv"><b><span class="num" data-to="2">2</span></b><span class="mono">Leadership posts</span></div>
+</div>
+
+<!-- FEATURED PLATE BAND -->
+<div class="band">
+  <div class="band-top mono"><span>Archive</span><span>Select a plate to preview</span><span id="topmeta">Plate 01 / 07</span></div>
+  <div class="feat" id="feat">
+    <div class="dots" aria-hidden="true">
+      <i style="left:46%;top:14%"></i><i style="left:74%;top:26%"></i><i style="left:46%;top:44%"></i><i style="left:74%;top:50%"></i><i style="left:74%;top:72%"></i>
+    </div>
+    <div class="feat-top mono"><span id="f-label">Featured plate · Red Tag</span><span id="f-role">Project</span></div>
+    <div class="art" id="art" aria-hidden="true"></div>
+    <div class="feat-mid">
+      <h2 id="f-title">Red Tag Monitor</h2>
+      <p id="f-desc"></p>
+    </div>
+    <div class="feat-bot">
+      <div class="fm" id="f-meta"></div>
+      <div class="big" id="f-num">01</div>
+    </div>
+  </div>
+  <div class="strip" id="strip"></div>
+</div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sec-top mono rv"><span>(02)</span><span>Projects · 2 entries</span></div>
+  <h3 class="title rv">Projects<em>.</em></h3>
+
+  <div class="xp rv">
+    <div class="when mono">2026</div>
+    <div class="who"><b>Red Tag Monitor</b><span>Real-time monitoring system</span>
+      <div><a class="plink mono" href="https://github.com/yochitcheedella" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+    <ul>
+      <li>Developed a real-time object monitoring system using computer vision and RFID-based verification.</li>
+      <li>Implemented COCO-SSD object detection and polygon-based Region of Interest (ROI) monitoring.</li>
+      <li>Integrated stationary-object validation, event logging, evidence capture and automated alerts.</li>
+    </ul>
+  </div>
+  <div class="xp rv">
+    <div class="when mono">2025</div>
+    <div class="who"><b>RK Furnishings</b><span>Business website</span>
+      <div><a class="plink mono" href="https://github.com/yochitcheedella" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+    <ul>
+      <li>Developed a responsive business website to showcase furniture products and services.</li>
+      <li>Designed user-friendly product sections and navigation to improve the customer browsing experience.</li>
+      <li>Implemented responsive layouts for seamless access across desktop and mobile devices.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="sec-top mono rv"><span>(03)</span><span>Experience · 3 roles</span></div>
+  <h3 class="title rv">Experience<em>.</em></h3>
+
+  <div class="xp rv">
+    <div class="when mono">Jul 2026 – Present</div>
+    <div class="who"><b>HyperTest Inc.</b><span>Junior Software Engineer</span></div>
+    <ul>
+      <li>Contributed to software development and application feature implementation.</li>
+      <li>Worked on debugging, testing and resolving application issues.</li>
+      <li>Collaborated with team members to improve application functionality and software quality.</li>
+    </ul>
+  </div>
+  <div class="xp rv">
+    <div class="when mono">Sep – Oct 2026</div>
+    <div class="who"><b>Nokia</b><span>AI/ML Intern · Chennai, India</span></div>
+    <ul>
+      <li>Developed a Real-Time Red Tag Area Monitoring System using computer vision and RFID-based verification.</li>
+      <li>Implemented COCO-SSD object detection with polygon-based Region of Interest (ROI) monitoring.</li>
+      <li>Integrated RFID authentication and stationary-object validation to identify authorised and unauthorised object placements.</li>
+    </ul>
+  </div>
+  <div class="xp rv">
+    <div class="when mono">Sep – Oct 2026</div>
+    <div class="who"><b>HireDude</b><span>Campus Ambassador Intern</span></div>
+    <ul>
+      <li>Promoted career opportunities and organisational initiatives among college students.</li>
+      <li>Supported campus outreach, student engagement and promotional activities.</li>
+      <li>Encouraged student participation in internship and career development opportunities.</li>
+    </ul>
+  </div>
+
+  <div class="subhead mono rv">Education</div>
+  <div class="xp rv">
+    <div class="when mono">Jul 2024 – Present</div>
+    <div class="who"><b>Vishnu Institute of Technology</b><span>B.Tech, Artificial Intelligence and Data Science</span></div>
+    <ul><li>GPA 9.23 / 10.</li></ul>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="sec-top mono rv"><span>(04)</span><span>Leadership · 2 positions</span></div>
+  <h3 class="title rv">Leadership<em>.</em></h3>
+
+  <div class="xp rv">
+    <div class="when mono">Nov 2026 – Present</div>
+    <div class="who"><b>Google</b><span>Gemini Campus Ambassador</span></div>
+    <ul>
+      <li>Promote Google Gemini and generative AI awareness within the college community.</li>
+      <li>Encourage students to explore AI tools for learning, productivity and innovation.</li>
+    </ul>
+  </div>
+  <div class="xp rv">
+    <div class="when mono">2025 – Present</div>
+    <div class="who"><b>E-Cell · Vishnu Institute of Technology</b><span>R&amp;D Lead, Entrepreneurship Cell</span></div>
+    <ul>
+      <li>Lead the Research and Development team, coordinating research initiatives and technical activities.</li>
+      <li>Contribute to planning and executing entrepreneurship events, hackathons and innovation-driven initiatives.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONSTELLATION -->
+<section id="constellation">
+  <div class="sec-top mono rv"><span>(05)</span><span>Constellation · Select a node</span></div>
+  <h3 class="title rv">Constel&shy;lation<em>.</em></h3>
+  <div class="const rv">
+    <div class="sky">
+      <svg id="sky" viewBox="0 0 600 465" role="img" aria-label="Constellation linking seven portfolio plates"><g id="skylines"></g><g id="skynodes"></g></svg>
+    </div>
+    <div class="skills">
+      <h4>Languages</h4><p>Java · Python · JavaScript · SQL · HTML · CSS</p>
+      <h4>Web &amp; APIs</h4><p>React.js · FastAPI · REST APIs</p>
+      <h4>AI &amp; Vision</h4><p>Machine Learning · Computer Vision · OpenCV · MediaPipe</p>
+      <h4>Data</h4><p>MySQL · Supabase · SQLite</p>
+      <h4>Foundations</h4><p>Data Structures &amp; Algorithms · OOP · Git · GitHub</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLATES -->
+<section id="plates">
+  <div class="sec-top mono rv"><span>(06)</span><span>Archive · 07 plates</span></div>
+  <h3 class="title rv">Plates<em>.</em></h3>
+  <div class="chips rv" id="chips">
+    <button class="chip on" data-g="all">All</button>
+    <button class="chip" data-g="Projects">Projects</button>
+    <button class="chip" data-g="Experience">Experience</button>
+    <button class="chip" data-g="Leadership">Leadership</button>
+  </div>
+  <div class="cards rv" id="cards"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="sec-top mono rv"><span>(07)</span><span>Contact</span></div>
+  <h3 class="title rv">Let's talk<em>.</em></h3>
+
+  <div class="c-grid rv">
+    <div class="c-info">
+      <p class="lede">Open to internships, full-time roles and collaborations in AI, computer vision and web development. Tell me about your enquiry and I'll get back to you as soon as I can.</p>
+      <div class="c-list">
+        <a href="mailto:yochitcheedella@gmail.com"><span class="k mono">Email</span><b>yochitcheedella@gmail.com</b></a>
+        <a href="https://github.com/yochitcheedella" target="_blank" rel="noopener"><span class="k mono">GitHub</span><b>github.com/yochitcheedella</b></a>
+        <a href="https://www.linkedin.com/in/yochit-cheedella-548530350/" target="_blank" rel="noopener"><span class="k mono">LinkedIn</span><b>Yochit Cheedella</b></a>
+        <div><span class="k mono">Based in</span><b>Bhimavaram, Andhra Pradesh, India</b></div>
+      </div>
+    </div>
+
+    <form class="c-form" id="form" novalidate>
+      <h4>Send an enquiry</h4>
+      <p class="sub">Fields marked <span class="red">*</span> are required.</p>
+
+      <div class="row">
+        <div class="fld" data-f="name"><label class="mono" for="fn">Full name <i>*</i></label><input id="fn" name="name" type="text" autocomplete="name" maxlength="80"><span class="err" role="alert"></span></div>
+        <div class="fld" data-f="email"><label class="mono" for="fe">Email <i>*</i></label><input id="fe" name="email" type="email" autocomplete="email" maxlength="120"><span class="err" role="alert"></span></div>
+      </div>
+      <div class="row">
+        <div class="fld" data-f="phone"><label class="mono" for="fp">Phone (optional)</label><input id="fp" name="phone" type="tel" autocomplete="tel" maxlength="20"><span class="err" role="alert"></span></div>
+        <div class="fld" data-f="type"><label class="mono" for="ft">Enquiry type <i>*</i></label>
+          <select id="ft" name="type">
+            <option value="">Select one</option>
+            <option>Internship opportunity</option>
+            <option>Full-time job opportunity</option>
+            <option>Project or freelance work</option>
+            <option>Collaboration</option>
+            <option>Speaking or event invitation</option>
+            <option>Something else</option>
+          </select><span class="err" role="alert"></span></div>
+      </div>
+      <div class="fld" data-f="subject"><label class="mono" for="fs">Subject <i>*</i></label><input id="fs" name="subject" type="text" maxlength="120"><span class="err" role="alert"></span></div>
+      <div class="fld" data-f="message"><label class="mono" for="fm">Message <i>*</i></label><textarea id="fm" name="message" maxlength="2000" placeholder="Tell me about the role, project or idea."></textarea><span class="cnt mono" id="cnt">0 / 2000</span><span class="err" role="alert"></span></div>
+
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input id="fh" type="text" tabindex="-1" autocomplete="off"></label></div>
+
+      <label class="consent"><input type="checkbox" id="fc"><span>I agree that my details may be used to reply to this enquiry.</span></label>
+      <div class="fld" data-f="consent" style="margin:-14px 0 14px"><span class="err" role="alert"></span></div>
+
+      <button class="submit" id="submit" type="submit">Send enquiry ↗</button>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+<footer class="mono"><span>© 2026 Yochit Cheedella</span><span>Bhimavaram, Andhra Pradesh, India · 16°32'N 81°31'E</span></footer>
+
+<script>
+const FORM_ENDPOINT = "";
+const MY_EMAIL = "yochitcheedella@gmail.com";
+
+const PLATES = [
+  { n:"01", group:"Projects", short:"Red Tag", label:"Red Tag", role:"Project", title:"Red Tag Monitor",
+    top:"2026 · Computer Vision · Plate 01 / 07",
+    desc:"A real-time monitoring system that uses COCO-SSD object detection and RFID verification to flag unauthorised objects inside a polygon-defined Region of Interest, with event logging, evidence capture and automated alerts.",
+    meta:[["Type","Project"],["Year","2026"],["Stack","COCO-SSD · RFID"]],
+    tags:"Computer vision · RFID · Alerts", x:150, y:110 },
+  { n:"02", group:"Projects", short:"RK Furnish", label:"RK Furnish", role:"Project", title:"RK Furnishings",
+    top:"2025 · Web Design · Plate 02 / 07",
+    desc:"A responsive business website that showcases a furniture shop's products and services, with clear product sections and navigation that make browsing easy on desktop and mobile.",
+    meta:[["Type","Business site"],["Year","2025"],["Focus","Responsive"]],
+    tags:"Responsive · Navigation · Product pages", x:210, y:320 },
+  { n:"03", group:"Experience", short:"HyperTest", label:"HyperTest", role:"Junior Software Engineer", title:"HyperTest Inc.",
+    top:"2026 · Software Engineering · Plate 03 / 07",
+    desc:"Building and shipping application features, debugging, testing and resolving issues, and working with the team to raise software quality.",
+    meta:[["Role","Junior SWE"],["Since","Jul 2026"],["Focus","Quality"]],
+    tags:"Features · Testing · Debugging", x:300, y:60 },
+  { n:"04", group:"Experience", short:"Nokia", label:"Nokia", role:"AI/ML Intern", title:"Nokia · AI/ML",
+    top:"2026 · Chennai · Plate 04 / 07",
+    desc:"Built a real-time Red Tag Area monitoring system with computer vision and RFID, using polygon-based ROI monitoring and stationary-object validation to separate authorised from unauthorised placements.",
+    meta:[["Role","AI/ML Intern"],["When","Sep – Oct 2026"],["Where","Chennai"]],
+    tags:"Computer vision · RFID · ROI", x:450, y:140 },
+  { n:"05", group:"Experience", short:"HireDude", label:"HireDude", role:"Campus Ambassador Intern", title:"HireDude",
+    top:"2026 · Outreach · Plate 05 / 07",
+    desc:"Promoted career opportunities among college students, supported campus outreach and promotions, and encouraged participation in internships and career development programmes.",
+    meta:[["Role","Ambassador Intern"],["When","Sep – Oct 2026"],["Focus","Outreach"]],
+    tags:"Outreach · Engagement · Promotion", x:500, y:290 },
+  { n:"06", group:"Leadership", short:"Gemini", label:"Gemini", role:"Campus Ambassador", title:"Google Gemini",
+    top:"2026 · Community · Plate 06 / 07",
+    desc:"Promoting Google Gemini and generative AI awareness on campus, and encouraging students to use AI tools for learning, productivity and innovation.",
+    meta:[["Role","Ambassador"],["Since","Nov 2026"],["Topic","Generative AI"]],
+    tags:"Generative AI · Community", x:360, y:370 },
+  { n:"07", group:"Leadership", short:"E-Cell", label:"E-Cell", role:"R&D Lead", title:"E-Cell · VIT",
+    top:"2025 · Research & Innovation · Plate 07 / 07",
+    desc:"Leading the Research and Development team at Vishnu Institute of Technology, driving hackathons and entrepreneurship initiatives.",
+    meta:[["Role","R&D Lead"],["Since","2025"],["Events","Hackathons"]],
+    tags:"Research · Hackathons · Leadership", x:80, y:220 }
+];
+
+const R = "#e8321c";
+const ART = [
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="194" height="154" opacity=".35"/><polygon points="22,132 58,34 168,44 186,126" stroke="${R}" stroke-dasharray="5 4" stroke-width="1.6"/><rect x="72" y="66" width="36" height="52" stroke="${R}"/><rect x="72" y="54" width="68" height="12" fill="${R}" stroke="none"/><text x="76" y="63" font-size="7.5" fill="#fff" stroke="none">UNAUTH 0.94</text><rect x="122" y="88" width="32" height="30" opacity=".8"/><text x="122" y="84" font-size="7" fill="currentColor" stroke="none" opacity=".8">box 0.88</text><circle class="pulse" cx="34" cy="26" r="3.5" fill="${R}" stroke="none"/><path d="M152 26a12 12 0 0 1 12 12M152 17a21 21 0 0 1 21 21" opacity=".7"/><line class="scan" x1="6" x2="194" y1="10" y2="10" stroke="${R}" opacity=".7"/></svg>`,
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="6" width="192" height="148" opacity=".45"/><line x1="4" y1="26" x2="196" y2="26" opacity=".45"/><circle cx="15" cy="16" r="2.5" fill="currentColor" stroke="none"/><circle cx="24" cy="16" r="2.5" fill="currentColor" stroke="none" opacity=".6"/><circle cx="33" cy="16" r="2.5" fill="${R}" stroke="none"/><rect x="16" y="36" width="96" height="13" fill="${R}" stroke="none"/><rect x="16" y="55" width="64" height="5" opacity=".5"/><rect x="16" y="64" width="44" height="5" opacity=".35"/><rect x="16" y="82" width="52" height="60"/><rect x="74" y="82" width="52" height="60"/><rect x="132" y="82" width="52" height="60"/><path d="M26 124h32M30 124v-18h24v18M30 112h24" opacity=".8"/><path d="M86 130h32M92 130v-26M112 130v-26M92 104h20" opacity=".8"/><circle cx="158" cy="112" r="16" opacity=".8"/><path d="M146 112h24" opacity=".8"/></svg>`,
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="6" width="192" height="148" opacity=".4"/><line x1="4" y1="26" x2="196" y2="26" opacity=".4"/><text x="14" y="20" font-size="8" fill="currentColor" stroke="none" opacity=".8">tests · running</text><rect x="14" y="38" width="13" height="13"/><path d="M17 45l3 3 6-7" stroke="${R}" stroke-width="1.8"/><line x1="38" y1="44" x2="150" y2="44" opacity=".6"/><rect x="14" y="66" width="13" height="13"/><path d="M17 73l3 3 6-7" stroke="${R}" stroke-width="1.8"/><line x1="38" y1="72" x2="128" y2="72" opacity=".6"/><rect x="14" y="94" width="13" height="13"/><path d="M17 97l7 7M24 97l-7 7" stroke="${R}" stroke-width="1.8"/><line x1="38" y1="100" x2="164" y2="100" stroke="${R}"/><rect x="14" y="122" width="13" height="13"/><line x1="38" y1="128" x2="112" y2="128" opacity=".35"/><circle class="pulse" cx="176" cy="128" r="4" fill="${R}" stroke="none"/></svg>`,
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="100" cy="80" r="74" opacity=".25" stroke-dasharray="3 5"/><circle cx="100" cy="80" r="52" opacity=".4" stroke-dasharray="3 5"/><rect x="72" y="52" width="56" height="56" stroke-width="1.6"/><rect x="86" y="66" width="28" height="28" fill="${R}" stroke="none"/><path d="M82 52v-10M94 52v-10M106 52v-10M118 52v-10M82 108v10M94 108v10M106 108v10M118 108v10M72 62h-10M72 74h-10M72 86h-10M72 98h-10M128 62h10M128 74h10M128 86h10M128 98h10" opacity=".7"/><circle class="pulse" cx="174" cy="40" r="4" fill="${R}" stroke="none"/><circle cx="26" cy="124" r="4" fill="currentColor" stroke="none"/><text x="130" y="30" font-size="7.5" fill="currentColor" stroke="none" opacity=".8">RFID ✓</text></svg>`,
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><g opacity=".6"><line x1="100" y1="80" x2="34" y2="34"/><line x1="100" y1="80" x2="166" y2="30"/><line x1="100" y1="80" x2="30" y2="124"/><line x1="100" y1="80" x2="172" y2="126"/><line x1="100" y1="80" x2="100" y2="18"/></g><circle cx="100" cy="80" r="18" fill="${R}" stroke="none"/><circle cx="100" cy="76" r="5" fill="#fff" stroke="none"/><path d="M91 90a9 9 0 0 1 18 0" stroke="#fff"/><g fill="var(--featbg)"><circle cx="34" cy="34" r="10"/><circle cx="166" cy="30" r="10"/><circle cx="30" cy="124" r="10"/><circle cx="172" cy="126" r="10"/><circle cx="100" cy="18" r="8"/></g><circle class="pulse" cx="166" cy="30" r="3" fill="${R}" stroke="none"/></svg>`,
+`<svg viewBox="0 0 200 160" fill="none"><path class="pulse" d="M92 14C97 62 114 80 168 84C114 88 97 106 92 154C87 106 70 88 16 84C70 80 87 62 92 14Z" fill="${R}"/><path d="M160 22c2 14 8 20 22 22c-14 2-20 8-22 22c-2-14-8-20-22-22c14-2 20-8 22-22Z" stroke="currentColor" stroke-width="1.2"/><circle cx="30" cy="134" r="3" fill="currentColor" opacity=".7"/><circle cx="176" cy="132" r="2" fill="currentColor" opacity=".5"/></svg>`,
+`<svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.2"><line x1="10" y1="140" x2="190" y2="140" opacity=".5"/><rect x="22" y="112" width="22" height="28" opacity=".7"/><rect x="56" y="94" width="22" height="46" opacity=".8"/><rect x="90" y="76" width="22" height="64"/><rect x="124" y="54" width="22" height="86" fill="${R}" stroke="none"/><rect x="158" y="30" width="22" height="110" fill="currentColor" stroke="none" opacity=".9"/><path d="M33 100L67 82L101 64L135 42L169 18" stroke="${R}" stroke-width="1.6" stroke-dasharray="4 3"/><circle class="pulse" cx="169" cy="18" r="4.5" fill="${R}" stroke="none"/></svg>`
+];
+
+const $ = id => document.getElementById(id);
+const strip = $("strip"), feat = $("feat");
+
+function show(i, animate){
+  const p = PLATES[i];
+  $("f-label").textContent = "Featured plate · " + p.label;
+  $("f-role").textContent = p.role;
+  $("f-title").textContent = p.title;
+  $("f-desc").textContent = p.desc;
+  $("f-num").textContent = p.n;
+  $("art").innerHTML = ART[i];
+  $("topmeta").textContent = "Plate " + p.n + " / 07";
+  $("f-meta").innerHTML = p.meta.map(m=>`<div><span class="mono">${m[0]}</span><b>${m[1]}</b></div>`).join("");
+  strip.querySelectorAll("button").forEach((b,j)=>b.classList.toggle("on", j===i));
+  document.querySelectorAll(".node").forEach(nd=>nd.classList.toggle("on", +nd.dataset.i===i));
+  if(animate){ feat.classList.remove("swap"); void feat.offsetWidth; feat.classList.add("swap"); }
+}
+
+PLATES.forEach((p,i)=>{
+  const b = document.createElement("button");
+  b.innerHTML = `<b>${p.n}</b><span class="mono">${p.short}</span><small class="mono">${p.group}</small>`;
+  b.addEventListener("click",()=>show(i,true));
+  strip.appendChild(b);
+
+  const c = document.createElement("div");
+  c.className = "pc"; c.dataset.group = p.group;
+  c.innerHTML = `<div class="th">${ART[i]}</div><div><div class="n">${p.n}</div><h5>${p.title}</h5><p>${p.desc}</p></div><div class="tags mono">${p.group} · ${p.tags}</div>`;
+  c.addEventListener("click",()=>{ show(i,true); document.querySelector(".band").scrollIntoView({behavior:"smooth"}); });
+  $("cards").appendChild(c);
+});
+
+/* constellation */
+const NS = "http://www.w3.org/2000/svg";
+const lines = $("skylines"), nodes = $("skynodes");
+const order = [6,0,2,3,4,5,1,6];
+for(let k=0;k<order.length-1;k++){
+  const a = PLATES[order[k]], b = PLATES[order[k+1]];
+  const l = document.createElementNS(NS,"line");
+  l.setAttribute("x1",a.x);l.setAttribute("y1",a.y);l.setAttribute("x2",b.x);l.setAttribute("y2",b.y);
+  l.setAttribute("stroke","#4a4a46");l.setAttribute("stroke-width","1");
+  lines.appendChild(l);
+}
+[[30,40],[560,60],[540,330],[40,400],[300,430],[580,420],[120,40],[520,200],[260,200],[330,300]].forEach(([x,y],k)=>{
+  const c = document.createElementNS(NS,"circle");
+  c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",k%3?1:1.6);c.setAttribute("fill","#6b6962");
+  lines.appendChild(c);
+});
+PLATES.forEach((p,i)=>{
+  const g = document.createElementNS(NS,"g");
+  g.setAttribute("class","node"); g.dataset.i = i; g.setAttribute("tabindex","0"); g.setAttribute("role","button");
+  g.setAttribute("aria-label", p.n+" "+p.title);
+  g.innerHTML = `<circle class="h" cx="${p.x}" cy="${p.y}" r="16"/><circle class="c" cx="${p.x}" cy="${p.y}" r="6"/><text x="${p.x+14}" y="${p.y+4}">${p.n} ${p.short}</text>`;
+  g.addEventListener("click",()=>show(i,true));
+  g.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();show(i,true);} });
+  nodes.appendChild(g);
+});
+
+/* archive filters */
+$("chips").addEventListener("click",e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));
+  document.querySelectorAll(".pc").forEach(c=>c.classList.toggle("hide", b.dataset.g!=="all" && c.dataset.group!==b.dataset.g));
+});
+
+/* IST clock */
+function tick(){
+  const t = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date());
+  $("clock").textContent = "IST " + t + " · +05:30";
+}
+tick(); setInterval(tick,1000);
+
+/* grid + mobile menu */
+$("gridbtn").addEventListener("click",()=>document.body.classList.toggle("noguides"));
+const nav = $("nav"), menubtn = $("menubtn");
+menubtn.addEventListener("click",()=>{ const o = nav.classList.toggle("open"); menubtn.setAttribute("aria-expanded",o); });
+nav.addEventListener("click",e=>{ if(e.target.tagName==="A"){ nav.classList.remove("open"); menubtn.setAttribute("aria-expanded","false"); } });
+
+/* reveal on scroll + active nav link */
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.12});
+  document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+  const links = [...nav.querySelectorAll("a")];
+  const so = new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){ links.forEach(a=>a.classList.toggle("act", a.getAttribute("href")==="#"+e.target.id)); }
+  }),{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("main section[id]").forEach(s=>so.observe(s));
+}else{
+  document.querySelectorAll(".rv").forEach(el=>el.classList.add("in"));
+}
+
+/* ===== Enquiry form ===== */
+const form = $("form"), statusBox = $("status"), submitBtn = $("submit");
+const fields = { name:$("fn"), email:$("fe"), phone:$("fp"), type:$("ft"), subject:$("fs"), message:$("fm") };
+
+$("fm").addEventListener("input",()=>{ $("cnt").textContent = $("fm").value.length + " / 2000"; });
+
+function setErr(key,msg){
+  const wrap = form.querySelector(`.fld[data-f="${key}"]`);
+  wrap.classList.toggle("bad",!!msg);
+  wrap.querySelector(".err").textContent = msg || "";
+}
+function validate(){
+  let ok = true, first = null;
+  const v = k => fields[k].value.trim();
+  const check = (key,cond,msg)=>{ setErr(key, cond?"":msg); if(!cond){ ok=false; if(!first) first=fields[key]||$("fc"); } };
+  check("name", v("name").length>=2, "Please enter your full name.");
+  check("email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email")), "Please enter a valid email address.");
+  check("phone", v("phone")==="" || /^[+\d][\d\s()-]{6,18}$/.test(v("phone")), "Please enter a valid phone number or leave it empty.");
+  check("type", v("type")!=="", "Please choose an enquiry type.");
+  check("subject", v("subject").length>=3, "Please add a short subject.");
+  check("message", v("message").length>=20, "Please write at least 20 characters.");
+  check("consent", $("fc").checked, "Please tick the box to continue.");
+  if(first) first.focus();
+  return ok;
+}
+function showStatus(html,ok){
+  statusBox.className = "status show" + (ok?" ok":"");
+  statusBox.innerHTML = html;
+}
+Object.values(fields).forEach(el=>el.addEventListener("input",()=>{
+  const k = Object.keys(fields).find(x=>fields[x]===el); if(k) setErr(k,"");
+}));
+$("fc").addEventListener("change",()=>setErr("consent",""));
+
+form.addEventListener("submit", async e=>{
+  e.preventDefault();
+  statusBox.className = "status";
+  if($("fh").value) return;
+  if(!validate()) return;
+
+  const data = {};
+  Object.keys(fields).forEach(k=>data[k]=fields[k].value.trim());
+  const subject = "Portfolio enquiry: " + data.subject;
+  const text = [
+    "Name: "+data.name, "Email: "+data.email, data.phone?("Phone: "+data.phone):null,
+    "Type: "+data.type, "", data.message
+  ].filter(x=>x!==null).join("\n");
+  const mailto = "mailto:"+MY_EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
+
+  if(!FORM_ENDPOINT){
+    showStatus('Your email app should open with the enquiry filled in. If it does not, <a href="'+mailto+'">click here</a> or write to '+MY_EMAIL+'.', true);
+    window.location.href = mailto;
+    return;
+  }
+  submitBtn.disabled = true; submitBtn.textContent = "Sending…";
+  try{
+    const res = await fetch(FORM_ENDPOINT,{
+      method:"POST",
+      headers:{ "Content-Type":"application/json", "Accept":"application/json" },
+      body: JSON.stringify({ ...data, _subject: subject })
+    });
+    if(!res.ok) throw new Error("bad status");
+    showStatus("Thank you, "+data.name.split(" ")[0]+". Your enquiry has been sent and I'll reply to "+data.email+" soon.", true);
+    form.reset(); $("cnt").textContent = "0 / 2000";
+  }catch(err){
+    showStatus('Sorry, the message could not be sent. Please <a href="'+mailto+'">email me directly</a>.', false);
+  }finally{
+    submitBtn.disabled = false; submitBtn.textContent = "Send enquiry ↗";
+  }
+});
+
+/* ===== v5 interactions ===== */
+const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* skills marquee */
+(function(){
+  const items = ["Python","Java","JavaScript","React.js","FastAPI","OpenCV","MediaPipe","Computer Vision","Machine Learning","SQL","MySQL","Supabase","SQLite","Git"];
+  const html = items.map(x=>`<span>${x}</span>`).join("");
+  $("mtrack").innerHTML = html + html;
+})();
+
+/* role typer */
+(function(){
+  const words = ["AI Engineer","Software Developer","Computer Vision","React Developer","Java Developer"];
+  const el = $("rot");
+  if(reduce){ el.textContent = words.join(" · "); return; }
+  let w = 0, c = 0, del = false;
+  (function loop(){
+    const word = words[w];
+    el.textContent = word.slice(0,c);
+    let d = del ? 38 : 85;
+    if(!del && c===word.length){ del = true; d = 1400; }
+    else if(del && c===0){ del = false; w = (w+1)%words.length; d = 300; }
+    c += del ? -1 : 1;
+    setTimeout(loop,d);
+  })();
+})();
+
+/* count-up stats */
+(function(){
+  const nums = document.querySelectorAll(".num");
+  if(reduce || !("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return; io.unobserve(e.target);
+    const el = e.target, to = parseFloat(el.dataset.to), dec = +(el.dataset.dec||0), t0 = performance.now(), dur = 1400;
+    (function step(now){
+      const k = Math.min((now-t0)/dur,1), v = to*(1-Math.pow(1-k,3));
+      el.textContent = v.toFixed(dec);
+      if(k<1) requestAnimationFrame(step); else el.textContent = to.toFixed(dec);
+    })(t0);
+  }),{threshold:.6});
+  nums.forEach(n=>{ n.textContent = (0).toFixed(+(n.dataset.dec||0)); io.observe(n); });
+})();
+
+/* scroll progress + back to top */
+(function(){
+  const bar = $("progress"), top = $("totop"); let tick = false;
+  function upd(){
+    const h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = "scaleX(" + (h>0 ? Math.min(scrollY/h,1) : 0) + ")";
+    top.classList.toggle("show", scrollY>800);
+    tick = false;
+  }
+  addEventListener("scroll",()=>{ if(!tick){ tick = true; requestAnimationFrame(upd); } },{passive:true});
+  top.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+  upd();
+})();
+
+/* spotlight on featured plate */
+feat.addEventListener("pointermove",e=>{
+  const r = feat.getBoundingClientRect();
+  feat.style.setProperty("--mx",(e.clientX-r.left)+"px");
+  feat.style.setProperty("--my",(e.clientY-r.top)+"px");
+});
+
+/* theme toggle */
+(function(){
+  const root = document.documentElement, btn = $("themebtn");
+  function apply(m){
+    root.dataset.theme = m;
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", m==="dark" ? "#121211" : "#f2f1ec");
+  }
+  if(root.dataset.theme) apply(root.dataset.theme);
+  btn.addEventListener("click",()=>{
+    const m = root.dataset.theme==="dark" ? "light" : "dark";
+    apply(m);
+    try{ localStorage.setItem("theme",m); }catch(e){}
+  });
+})();
+
+show(0,false);
+</script>
+</body>
 </html>
